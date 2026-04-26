@@ -1,6 +1,6 @@
 streamlit
 pandas
-scikit-learn
-kagglehub
 numpy
 matplotlib
+seaborn
+scikit-learn
